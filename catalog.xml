@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalog PUBLIC "-//OASIS//DTD Entity Resolution XML Catalog V1.0//EN" 
+    "http://www.oasis-open.org/committees/entity/release/1.0/catalog.dtd">
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+    <!-- 定义公共标识符到本地 DTD 的映射 -->
+    <public publicId="-//PAOHAIJIAO//DTD API CURL 1.0//EN" 
+            uri="apis.dtd"/>
+    
+    <!-- 定义系统标识符到本地 DTD 的映射 -->
+    <system systemId="http://github.com/paohaijiao/dtd/apis.dtd" 
+            uri="apis.dtd"/>
+</catalog>
